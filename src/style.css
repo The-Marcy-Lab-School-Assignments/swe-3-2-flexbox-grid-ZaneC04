@@ -23,18 +23,18 @@ header {
   border-bottom: 1px solid #d1d1d1;
 }
 
-nav > a {
+nav>a {
   font-size: 1.3rem;
   text-decoration: none;
   color: #333;
   font-weight: bold;
 }
 
-nav > a:hover {
+nav>a:hover {
   text-decoration: underline;
 }
 
-header > input {
+header>input {
   padding: 10px 20px;
 }
 
@@ -46,3 +46,78 @@ footer {
 /* ================================ */
 /* Add your CSS below this line */
 /* ================================ */
+
+header,
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav {
+  justify-content: center;
+  gap: 20px;
+}
+
+h1 {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+section {
+  display: flex;
+  flex: 1;
+  gap: 40px;
+}
+
+aside>ul {
+  display: none;
+}
+
+aside>ul>li:hover {
+  text-decoration: underline;
+  cursor: pointer;
+
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+figcaption {
+  font-weight: bold;
+}
+
+.product:hover {
+  box-shadow: 10px 10px 5px lightgrey;
+  cursor: pointer;
+}
+
+
+
+@media (min-width: 768px) {
+  .product-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  aside>ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+}
+
+@media (min-width: 992px) {
+  .product-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .product-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
